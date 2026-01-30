@@ -1,4 +1,4 @@
-Steps 1 to 30 to be  followed for minikube deployment are below.
+Steps followed for minikube deployment are below.
 
 Make sure you have minikube running , installed and context is updated and have enough memory and cpu for the payload
 
@@ -29,7 +29,7 @@ Once the token is created just view it and store it for next use
 ./get-chaos-mesh-token.sh can be used if step number 23 and 25 are not run manually.
 
 
-
+##########################################################################################################################################################
 
 
 

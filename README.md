@@ -1,3 +1,47 @@
+Steps 1 to 30 to be  followed for minikube deployment are below.
+
+Make sure you have minikube running , installed and context is updated and have enough memory and cpu for the payload
+
+minikube update-context   
+
+git clone https://github.com/gitwithnj/Chaos_mesh_minikube_tf.git
+
+cd terraform 
+
+terrafform init
+
+terraform plan
+
+terraform apply 
+
+once the terraform is sucessful , try to open the chaos service via port forwarding option and login to the chaos mesh dashboard via token
+
+Generate token steps 
+
+Kubectl get ns
+
+kubectl get pod -n chaos-mesh
+
+kubectl create token chaos-mesh-experimenter -n chaos-mesh
+
+kubectl create token chaos-mesh-experimenter -n chaos-mesh --duration=8760h
+Once the token is created just view it and store it for next use
+./get-chaos-mesh-token.sh can be used if step number 23 and 25 are not run manually.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Shopping Site - Kubernetes Application for Minikube
 
 A complete e-commerce shopping site example running on Kubernetes with Minikube. This application demonstrates a microservices architecture with frontend, backend API, PostgreSQL database, and Redis cache.
